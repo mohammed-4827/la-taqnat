@@ -1,0 +1,6 @@
+Font distribution notice
+
+The seven font binaries in fonts/ are unmodified from google/fonts commit 659809eda7ec80537c26fcc286990c183a71dab0, under ofl/arefruqaa, ofl/amiri, ofl/reemkufi, ofl/notonaskharabic, ofl/ibmplexsansarabic, ofl/lalezar and ofl/markazitext.
+Repository: https://github.com/google/fonts/tree/659809eda7ec80537c26fcc286990c183a71dab0/ofl
+Each corresponding family-OFL.txt contains the original copyright and full SIL Open Font License. Keep the notices when redistributing.
+Segoe UI is selected from the user's Windows installation. Its font file is not redistributed.

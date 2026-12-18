@@ -1,0 +1,11 @@
+PASS  Hidden top-level controller and single persistent popup
+PASS  Second launch exits and requests settings on first process
+PASS  Tray double click opens settings without displaying a reminder
+PASS  Manual display while paused
+PASS  Popup topmost and does not activate
+PASS  Popup bounded by work area
+PASS  Replacement reuses popup HWND
+PASS  Click dismisses popup
+PASS  Both limited entries exhausted, third display skipped
+PASS  Simulated shell and power deliveries leave controller alive and paused
+PASS  Normal process exit

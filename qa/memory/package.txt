@@ -1,0 +1,2 @@
+La-Taqnat-Release-x86.zip 40723aacdde86b97def522dd4131f18303c621d52edd64a17e29927dd4c8644a
+La-Taqnat-Release-x64.zip 661629d45d03f57a7607e32e394a9ca023bd773f0e5ebb2a25a2445cbcb08350

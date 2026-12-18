@@ -1,0 +1,5 @@
+  thread #1
+      frame #0: 0x00007ffa65b31104 win32u.dll`NtUserGetMessage + 20
+      frame #1: 0x00007ffa671b234e user32.dll`GetMessageW + 46
+      frame #2: 0x00007ff75f7f1f7b LaTaqnat.exe`
+      frame #3: 0x00007ff75f803ba9 LaTaqnat.exe`

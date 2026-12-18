@@ -1,0 +1,5 @@
+  thread #1
+      frame #0: 0x00007ffa65b3a264 win32u.dll`NtUserPrintWindow + 20
+      frame #1: 0x00007ff695c92bab observer.exe`wmain + 5947
+      frame #2: 0x00007ff695c9110d observer.exe`__tmainCRTStartup at crtexe.c:271:11
+      frame #3: 0x00007ffa66bb7124 kernel32.dll`BaseThreadInitThunk + 20

@@ -1,0 +1,2 @@
+x64 - 78 verified files, Defender exit 0
+x86 - 78 verified files, Defender exit 0

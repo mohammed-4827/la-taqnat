@@ -1,0 +1,10 @@
+x64 LF 0
+x64 CRLF 0
+x64 BOM-LF 0
+x64 BOM-CRLF 0
+x64 absent 0
+x86 LF 0
+x86 CRLF 0
+x86 BOM-LF 0
+x86 BOM-CRLF 0
+x86 absent 0

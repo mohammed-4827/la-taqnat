@@ -1,0 +1,12 @@
+x64 storage OK
+x64 registry OK
+x64 dialog FAIL Test timed out.
+x64 delay OK
+x64 lifecycle OK
+x64 static OK
+x86 storage OK
+x86 registry OK
+x86 dialog FAIL Test timed out.
+x86 delay OK
+x86 lifecycle OK
+x86 static OK

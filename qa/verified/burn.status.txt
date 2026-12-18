@@ -1,0 +1,4 @@
+final-x64-0 0
+final-x64-1 0
+final-x86-0 0
+final-x86-1 0

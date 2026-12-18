@@ -1,0 +1,3 @@
+PASS native clean first run and language
+PASS 2048 buffers allocated and 2048 freed; 1024 real reads and 1024 injected second-query errors; process handles 125 to 125
+PASS 4118 assertions

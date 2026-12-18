@@ -1,0 +1,926 @@
+[
+  {
+    "architecture": "x64",
+    "zip_sha256": "AB9C88860BB0A68843C51BE1775903F4BC82F3F9755F735FEC814E0D2B1878BD",
+    "files": [
+      {
+        "path": "azkar.ini",
+        "bytes": 327,
+        "sha256": "C6155AB9CD0D434AB518E24A54370231FFFFF11FC192006D8ACFF9ECB189C606"
+      },
+      {
+        "path": "BACKUP-SCHEMA.md",
+        "bytes": 4974,
+        "sha256": "9E9CC9A01386DEE9A221AB3BD5B57C99BE5D123288FE87FF52CD08154406398A"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "bytes": 7538,
+        "sha256": "99362A64B70044877434FF64051872D6BB7134C48E8C5C9E340C0A5C98A5AA21"
+      },
+      {
+        "path": "LaTaqnat.exe",
+        "bytes": 481280,
+        "sha256": "003CE8CD215EA21276D48DCB1CE8FBBCC0482973D28388C4BE86DA7EE717CC32"
+      },
+      {
+        "path": "README.md",
+        "bytes": 13101,
+        "sha256": "89D1F32C05A19C2580E560B2260A42ECD147583AD8079170D13E9146F6ECCA78"
+      },
+      {
+        "path": "artwork\\01 - الشتاء - ترام الثلج.jpg",
+        "bytes": 15473,
+        "sha256": "3B31FA3BB616E8E5A04C11831278F998BCFFA5A46E6DB9DDD5F5B973AC4365C3"
+      },
+      {
+        "path": "artwork\\01-01 - الشتاء - حبر وثلج.jpg",
+        "bytes": 11808,
+        "sha256": "C222AB9B6D626EA4D5E0DE34C0CDF93E64A8B053024852386BDAD0C87CA9D1BE"
+      },
+      {
+        "path": "artwork\\01-02 - الشتاء - زجاج متجمّد (مرمّمة).jpg",
+        "bytes": 23111,
+        "sha256": "E3EEF68E5FD21EADED60F4594D2EBBE4F1D523F6837AB3256C77B382134451E9"
+      },
+      {
+        "path": "artwork\\01-03 - الشتاء - ليل من ورق.jpg",
+        "bytes": 11855,
+        "sha256": "624728D88A18ED2D0610B29EC5E009C8A9EB7C037B1AE11ACAED4C3197A1742E"
+      },
+      {
+        "path": "artwork\\01-04 - الشتاء - دفء الصوف (مرمّمة).jpg",
+        "bytes": 18871,
+        "sha256": "846DCC89D89FE3B1FF0D23459FF84DDC1EF639903DABA69163FCFF5A66FFD347"
+      },
+      {
+        "path": "artwork\\02 - الشتاء - شاي عند النافذة.jpg",
+        "bytes": 15731,
+        "sha256": "5F2D3B6F6458DF38E76C6668AD1E242EE27F7C76834817D3E77F33E13A0B0BE1"
+      },
+      {
+        "path": "artwork\\02-01 - الخريف - غابة الحبر (مرمّمة).jpg",
+        "bytes": 23034,
+        "sha256": "3ABA14C5A5397370534C1C016C14FCB5B5E2C738343783B511141E3C059ACACD"
+      },
+      {
+        "path": "artwork\\02-02 - الخريف - رصيف المطر.jpg",
+        "bytes": 12830,
+        "sha256": "CEA2ABE10C3C56A42137A1C047D98EDBC39695EBAB3A75AD46500BCCFCEA3D88"
+      },
+      {
+        "path": "artwork\\02-03 - الخريف - أوراق الكتان (مرمّمة).jpg",
+        "bytes": 15344,
+        "sha256": "6823222485622062D34D16E1D270B17CD3B8A833A79D1F1F56A6FB1181944ABC"
+      },
+      {
+        "path": "artwork\\02-04 - الخريف - حصاد من فوق (مرمّمة).jpg",
+        "bytes": 10683,
+        "sha256": "30D37ED4FA87466052937C054DE6F5CE4D81D5C2C7EF4B3D79118C72957200BF"
+      },
+      {
+        "path": "artwork\\03 - الشتاء - قفازات على الحبل.jpg",
+        "bytes": 17651,
+        "sha256": "F3F7D6EC242F528A4231B5ED61F6B7F70D1D9B8BA54957315E37BEF6F85958C4"
+      },
+      {
+        "path": "artwork\\03-01 - الربيع - أثر النبات.jpg",
+        "bytes": 12825,
+        "sha256": "AC56DAE73C9119321D379A1A401AFD4ED85CDEF7AC87ED9D0AE00EB920196365"
+      },
+      {
+        "path": "artwork\\03-02 - الربيع - حديقة الخزف.jpg",
+        "bytes": 18705,
+        "sha256": "49BE60FE8F2E5F2F67C95ADD888BD1D1BECF98A7D215B3BDBFB7261103B95D57"
+      },
+      {
+        "path": "artwork\\03-03 - الربيع - عدسة الندى.jpg",
+        "bytes": 9974,
+        "sha256": "671AF88578BDE8C6CA3DB1CC0CFFED223F64344876164D3742A1F7EBD16A4D0C"
+      },
+      {
+        "path": "artwork\\03-04 - الربيع - ريح التفتح.jpg",
+        "bytes": 13712,
+        "sha256": "D683CD56C6D24FFBE1EDD9224640E7188F9C7C3C57F2E0CE560B59E7BF27E1BA"
+      },
+      {
+        "path": "artwork\\04 - الخريف - عاصفة الورق.jpg",
+        "bytes": 20361,
+        "sha256": "BCA54B559A7A70D46B8AC09C96DD1EF3C0C77D41421297BFF62F1380D3FDAA29"
+      },
+      {
+        "path": "artwork\\04-01 - الصيف - ظل المشربية.jpg",
+        "bytes": 13447,
+        "sha256": "6F15D8D6CC12972A927B96CB40C0C638C9E21D3081939ABFD263FA04901EA6D2"
+      },
+      {
+        "path": "artwork\\04-02 - الصيف - ضوء تحت المية.jpg",
+        "bytes": 17443,
+        "sha256": "2C9F5CE107C3CAB64BA5030FED9F5B7F811D99E3E41250E86CFECF9522BE5E11"
+      },
+      {
+        "path": "artwork\\04-03 - الصيف - ملصق الشاطئ.jpg",
+        "bytes": 18353,
+        "sha256": "BD5327A714291C41131A03E75C20151A04C16705933D9616D264915CCAF50992"
+      },
+      {
+        "path": "artwork\\04-04 - الصيف - شرائح البطيخ.jpg",
+        "bytes": 15486,
+        "sha256": "496B33A8D758E79DD40DB1852F032809B9533CF6AE9537187A7F5CD61AF3CF04"
+      },
+      {
+        "path": "artwork\\05 - الخريف - عربة الكستناء.jpg",
+        "bytes": 22975,
+        "sha256": "7C99B5492D0670EC391A1AFCA9BEA79252D487BD15794B892D6EE9BC6973F65A"
+      },
+      {
+        "path": "artwork\\05-01 - رمضان - المسحراتي.jpg",
+        "bytes": 16861,
+        "sha256": "D963591F0C77AA37F68EF85ACE8305D0D16FF1206E3716617D8513AC48443349"
+      },
+      {
+        "path": "artwork\\05-02 - رمضان - أول رشفة.jpg",
+        "bytes": 12883,
+        "sha256": "CB6FAA22256041DA7925A343348C76A2BF6BA966D396D25572502AB6C39571C1"
+      },
+      {
+        "path": "artwork\\05-03 - رمضان - صفوف التراويح.jpg",
+        "bytes": 13480,
+        "sha256": "4B85567D90FD848F0B94BB22C5FE1688E1B461564213352B6FF50ECE673EA60F"
+      },
+      {
+        "path": "artwork\\05-04 - رمضان - زجاج الفانوس.jpg",
+        "bytes": 10811,
+        "sha256": "CBA37C5BB1AC6F8171DFE8E5D7D748973BB4685CF9D3AA03553226F1F83C40FA"
+      },
+      {
+        "path": "artwork\\05-05 - رمضان - ليل التلاوة.jpg",
+        "bytes": 12242,
+        "sha256": "4B69832498A61C58CE4F3C9C2CD6DB3732F91B69DE644463047D9F150E2B78EE"
+      },
+      {
+        "path": "artwork\\06 - الخريف - ثمرة الرمان.jpg",
+        "bytes": 12937,
+        "sha256": "208397B8BB5F00E031D6B94E975AC5E769DA5C029C2B0BA554404731CC7399B0"
+      },
+      {
+        "path": "artwork\\06-01 - عيد الفطر - صاج الكحك.jpg",
+        "bytes": 18743,
+        "sha256": "861F50DBBE0CC9129A201CA4F4AEAFD788C8150E53A9303C56B6BC2A91703FB1"
+      },
+      {
+        "path": "artwork\\06-02 - عيد الفطر - ظرف العيدية.jpg",
+        "bytes": 11719,
+        "sha256": "F1BC229E623402660501FEA5762D19B37270C6D07CCEF27D385E20F6658D1DC7"
+      },
+      {
+        "path": "artwork\\06-03 - عيد الفطر - أول زيارة.jpg",
+        "bytes": 18449,
+        "sha256": "61C79E3089513535C05AC134165B3893DAD06F49AA999BDB648B6F361D653DFF"
+      },
+      {
+        "path": "artwork\\06-04 - عيد الفطر - بالونات العيد.jpg",
+        "bytes": 17830,
+        "sha256": "96A69731588DA0FCB9D541EF7E871A85D808025E564124B3863B5ECEA431881F"
+      },
+      {
+        "path": "artwork\\06-05 - عيد الفطر - فسحة النيل.jpg",
+        "bytes": 12436,
+        "sha256": "56CA76E444C54B913F7876B0225607D46789CC9017D3F3A473EE43F43D20700A"
+      },
+      {
+        "path": "artwork\\07 - الربيع - قطار بين أزهار الخوخ.jpg",
+        "bytes": 30755,
+        "sha256": "027B2E011DB216D50BEECAE3F2DB7B8164A2B16D4F0231575A3D8F0BDBC58473"
+      },
+      {
+        "path": "artwork\\07-01 - عيد الأضحى - صحن المطاف.jpg",
+        "bytes": 16073,
+        "sha256": "6A7C1A436E8F4432D55E54A054682B462C13248BED0B4F1DE23480D472FD808F"
+      },
+      {
+        "path": "artwork\\07-02 - عيد الأضحى - خروف العيد.jpg",
+        "bytes": 16804,
+        "sha256": "4A5BB961DD47E3C972AC457B639686ADC25DEAD51C3CF988F8D3D89EF1AA3BC7"
+      },
+      {
+        "path": "artwork\\07-03 - عيد الأضحى - قسمة الأضحية.jpg",
+        "bytes": 14968,
+        "sha256": "30BB68388FA0FB9CE90A528478199F89B2BBF4D40CFF3913A0CB1AD7AB9A833E"
+      },
+      {
+        "path": "artwork\\07-04 - عيد الأضحى - خيام منى.jpg",
+        "bytes": 13586,
+        "sha256": "5AAA2042F453541260F2E6DAFBA9EF43A58ED338FDF640779EFF21EE6C331941"
+      },
+      {
+        "path": "artwork\\07-05 - عيد الأضحى - الفتة.jpg",
+        "bytes": 12779,
+        "sha256": "AD63C8240C86553B2D3C6D7D2B13A9F3D7633CC624AE01E4FFFFCB68208299DD"
+      },
+      {
+        "path": "artwork\\08 - الربيع - اليعسوب فوق البركة.jpg",
+        "bytes": 26121,
+        "sha256": "F6A3451DB47A60AF56FFF9B079FD141F06CA3E344832F250E308B5CF5852149A"
+      },
+      {
+        "path": "artwork\\09 - الربيع - بيت البذور.jpg",
+        "bytes": 24297,
+        "sha256": "95C52E0EF4AEA5A8D1F88AA719D6693946F8A56B239C631277EAEED92986697D"
+      },
+      {
+        "path": "artwork\\10 - الصيف - سينما السطح.jpg",
+        "bytes": 14469,
+        "sha256": "70E6B8E079E131D71054C5F4F5FCAD61ACE6C00FB455470E10E6F45E85FB778E"
+      },
+      {
+        "path": "artwork\\11 - الصيف - قفزة في المسبح.jpg",
+        "bytes": 20482,
+        "sha256": "7C35D1B6FCBBED410163307E4B2CC8E29FC8DC49E9CCA691C1C806E06B35FF72"
+      },
+      {
+        "path": "artwork\\12 - الصيف - ليمون وثلج.jpg",
+        "bytes": 20468,
+        "sha256": "F2AE7F071B5557BF589E35EDA2A6A3DE01424675492D35785743173153EE8150"
+      },
+      {
+        "path": "artwork\\13 - رمضان - مدفع الإفطار.jpg",
+        "bytes": 15974,
+        "sha256": "E69246EF050F081EC8691093CE7DA8B2B9D2867FC4C5804995746A2F1E74C228"
+      },
+      {
+        "path": "artwork\\14 - رمضان - طريق التراويح.jpg",
+        "bytes": 13088,
+        "sha256": "6EB8D79BFC0C884FEBAAE5B9D195832383AECC7A4173102E1B0467909FA58361"
+      },
+      {
+        "path": "artwork\\15 - رمضان - قطايف بعد الإفطار.jpg",
+        "bytes": 19287,
+        "sha256": "4846BB168AFDA74D417E0EC4365277FB31E9A6562829E6E90F8B64D61EBBFE4F"
+      },
+      {
+        "path": "artwork\\16 - عيد الفطر - أراجيح العيد.jpg",
+        "bytes": 26044,
+        "sha256": "1FA5304E90231E097A09CF7BF0986AC744CF70E738C38C9992A5CF548AFB2A71"
+      },
+      {
+        "path": "artwork\\17 - عيد الفطر - عطر بعد الصلاة.jpg",
+        "bytes": 19402,
+        "sha256": "F80DAEBC7FE096D29CF105C6F6AFC9D7C05AE5252DDF98181E786B0526C2C33A"
+      },
+      {
+        "path": "artwork\\18 - عيد الفطر - صباح العيد فوق السطوح.jpg",
+        "bytes": 22960,
+        "sha256": "07340A375173B0FE95339EFA1296CA623B7F36444315B32E2AD80C3D967DF589"
+      },
+      {
+        "path": "artwork\\19 - عيد الأضحى - صباح في الزريبة.jpg",
+        "bytes": 21722,
+        "sha256": "33FDED6CF710E6C292BA72434B3D066FAED90BCA5C0CF0455EFD294EB883DADE"
+      },
+      {
+        "path": "artwork\\20 - عيد الأضحى - صحن العيد عند الجيران.jpg",
+        "bytes": 20736,
+        "sha256": "10CF1E24F54DE813FAA511F776BE06CB064536BC4D130C0A332873EED9168B47"
+      },
+      {
+        "path": "artwork\\21 - عيد الأضحى - وقفة عرفات.jpg",
+        "bytes": 11423,
+        "sha256": "A7DC2FA96FD29EBFC6BEB20D23DC629450541EC8BF45F5E9177CD74DEF5BAFF4"
+      },
+      {
+        "path": "fonts\\Amiri-Regular.ttf",
+        "bytes": 431116,
+        "sha256": "AB391C4147D054C48976E98322AD0EEFE1427AA0E0502A12A4C75D80A70CFCD7"
+      },
+      {
+        "path": "fonts\\ArefRuqaa-Regular.ttf",
+        "bytes": 110696,
+        "sha256": "CEB786D83BA92F35E96EFCD8623C2858D288E0C543C8761BA35B1020989464F9"
+      },
+      {
+        "path": "fonts\\IBMPlexSansArabic-Regular.ttf",
+        "bytes": 235924,
+        "sha256": "6F611412270A132BBAC838DA9259D4C68569B4175F3B3B8FA3FA36A30B56DAB9"
+      },
+      {
+        "path": "fonts\\Lalezar-Regular.ttf",
+        "bytes": 290016,
+        "sha256": "7B80807BC831F141DE0F7DCF6816412BF0C548968D548C5156CA388733390EA9"
+      },
+      {
+        "path": "fonts\\MarkaziText[wght].ttf",
+        "bytes": 296896,
+        "sha256": "424B7331681160FF2A4B209BFC356EA9564D429A7DAEA43EE4DC28DE8FF4F9FE"
+      },
+      {
+        "path": "fonts\\NotoNaskhArabic[wght].ttf",
+        "bytes": 307592,
+        "sha256": "67B5A525A661B607971FBD3F96A81B89D3A768E74534FCA84F18AC97E6FAB72F"
+      },
+      {
+        "path": "fonts\\ReemKufi[wght].ttf",
+        "bytes": 127152,
+        "sha256": "33EAD1986CD48C138C4D906C9E5A6341877268461F97623409A2014DE1CD4AA4"
+      },
+      {
+        "path": "notices\\amiri-OFL.txt",
+        "bytes": 4389,
+        "sha256": "72DE68E5954F4FDD24702292EF5A32F003CA960EC9330DC86E5EEFB5DFFB9B22"
+      },
+      {
+        "path": "notices\\arefruqaa-OFL.txt",
+        "bytes": 4464,
+        "sha256": "41AC14451A624C69490E24B9AAAAA1F65DC9DC17C3F6F38172FC43D5BA654A1B"
+      },
+      {
+        "path": "notices\\FONT-SOURCES.txt",
+        "bytes": 590,
+        "sha256": "7D10D2F668EF4A8D59ED7891D1DE5168C294C96EE87C537E0AD37B017E84CB73"
+      },
+      {
+        "path": "notices\\ibmplexsansarabic-OFL.txt",
+        "bytes": 4456,
+        "sha256": "7E6B2818EDBD8F6A01AE80641CC8F16A51080D08FB4E532BE3A0B6F74ADB07DA"
+      },
+      {
+        "path": "notices\\lalezar-OFL.txt",
+        "bytes": 4383,
+        "sha256": "327BAC41D89CF9F32E0EFE353228018E1661CFF458A5D4905714958514DF7BD5"
+      },
+      {
+        "path": "notices\\markazitext-OFL.txt",
+        "bytes": 4485,
+        "sha256": "6E7F259EDF178C70B2EE36ACFCC934B76D1CD56BB58D2C8F2AB8B5DDED8BD430"
+      },
+      {
+        "path": "notices\\notonaskharabic-OFL.txt",
+        "bytes": 4382,
+        "sha256": "A7A5A25EB188BF1CD96982030D53E23C33485C69B1044A562254226857EE13AF"
+      },
+      {
+        "path": "notices\\reemkufi-OFL.txt",
+        "bytes": 4434,
+        "sha256": "3E1DEA8822E6E4008FE0EBD2F65F88579683CFEE198C0089407FA197535DBE65"
+      },
+      {
+        "path": "tools\\brotli-1.1.0-notice.txt",
+        "bytes": 1084,
+        "sha256": "3D180008E36922A4E8DAEC11C34C7AF264FED5962D07924AEA928C38E8663C94"
+      },
+      {
+        "path": "tools\\LICENSE",
+        "bytes": 1485,
+        "sha256": "0D74DE3C3CD3196A9ED1BC612CFD5F81D7509D66C4BE34A50F99D61BD1AD00D4"
+      },
+      {
+        "path": "tools\\ots-sanitize.exe",
+        "bytes": 1329152,
+        "sha256": "E9976A36F7DEED99488BD0C81379C92A0CB8A38FAEC3C74EAB6EFD08DC6EA17E"
+      },
+      {
+        "path": "tools\\SOURCE.txt",
+        "bytes": 169,
+        "sha256": "5171FD73332E06E25D463E9648E6FC662A08FA721D6C4B00399F923E5BF25ED3"
+      },
+      {
+        "path": "tools\\woff2-1.0.2-notice.txt",
+        "bytes": 1071,
+        "sha256": "D42A3E363D99DA22B860AB760FAA37DFA9781D74C9F3ED634D05109081616513"
+      },
+      {
+        "path": "tools\\zlib-1.3.2-notice.txt",
+        "bytes": 1002,
+        "sha256": "E32FF4E00D9D94930537635291DA39E7E612703334BF6FDE8C7F1686FE8A45A2"
+      }
+    ],
+    "executables": [
+      {
+        "file": "LaTaqnat.exe",
+        "flags": [
+          "IMAGE_DLL_CHARACTERISTICS_DYNAMIC_BASE (0x40)",
+          "IMAGE_DLL_CHARACTERISTICS_HIGH_ENTROPY_VA (0x20)",
+          "IMAGE_DLL_CHARACTERISTICS_NX_COMPAT (0x100)",
+          "IMAGE_DLL_CHARACTERISTICS_TERMINAL_SERVER_AWARE (0x8000)"
+        ],
+        "imports": [
+          "WTSAPI32.dll",
+          "ole32.dll",
+          "COMCTL32.dll",
+          "MSIMG32.dll",
+          "SHCORE.dll",
+          "GDI32.dll",
+          "USER32.dll",
+          "SHELL32.dll",
+          "ADVAPI32.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-private-l1-1-0.dll",
+          "KERNEL32.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "DWrite.dll",
+          "comdlg32.dll",
+          "bcrypt.dll",
+          "dwmapi.dll"
+        ],
+        "signature": "NotSigned"
+      },
+      {
+        "file": "tools/ots-sanitize.exe",
+        "flags": [
+          "IMAGE_DLL_CHARACTERISTICS_DYNAMIC_BASE (0x40)",
+          "IMAGE_DLL_CHARACTERISTICS_HIGH_ENTROPY_VA (0x20)",
+          "IMAGE_DLL_CHARACTERISTICS_NX_COMPAT (0x100)",
+          "IMAGE_DLL_CHARACTERISTICS_TERMINAL_SERVER_AWARE (0x8000)"
+        ],
+        "imports": [
+          "KERNEL32.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-utility-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-private-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "api-ms-win-crt-multibyte-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll"
+        ],
+        "signature": "NotSigned"
+      }
+    ],
+    "defender_exit": 0,
+    "defender_log": "addendum-defender-x64.txt",
+    "completed": "2026-12-14T10:07:48.7842823+02:00"
+  },
+  {
+    "architecture": "x86",
+    "zip_sha256": "484888A6855992875D8C932F65672002AC6B58D000E2CFFB1F80301535339B06",
+    "files": [
+      {
+        "path": "azkar.ini",
+        "bytes": 327,
+        "sha256": "C6155AB9CD0D434AB518E24A54370231FFFFF11FC192006D8ACFF9ECB189C606"
+      },
+      {
+        "path": "BACKUP-SCHEMA.md",
+        "bytes": 4974,
+        "sha256": "9E9CC9A01386DEE9A221AB3BD5B57C99BE5D123288FE87FF52CD08154406398A"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "bytes": 7538,
+        "sha256": "99362A64B70044877434FF64051872D6BB7134C48E8C5C9E340C0A5C98A5AA21"
+      },
+      {
+        "path": "LaTaqnat.exe",
+        "bytes": 511488,
+        "sha256": "A516A686EA14CF32B2EFCD40E5F1368C91E5AC4B8CC5012122791A1F48C764BB"
+      },
+      {
+        "path": "README.md",
+        "bytes": 13101,
+        "sha256": "89D1F32C05A19C2580E560B2260A42ECD147583AD8079170D13E9146F6ECCA78"
+      },
+      {
+        "path": "artwork\\01 - الشتاء - ترام الثلج.jpg",
+        "bytes": 15473,
+        "sha256": "3B31FA3BB616E8E5A04C11831278F998BCFFA5A46E6DB9DDD5F5B973AC4365C3"
+      },
+      {
+        "path": "artwork\\01-01 - الشتاء - حبر وثلج.jpg",
+        "bytes": 11808,
+        "sha256": "C222AB9B6D626EA4D5E0DE34C0CDF93E64A8B053024852386BDAD0C87CA9D1BE"
+      },
+      {
+        "path": "artwork\\01-02 - الشتاء - زجاج متجمّد (مرمّمة).jpg",
+        "bytes": 23111,
+        "sha256": "E3EEF68E5FD21EADED60F4594D2EBBE4F1D523F6837AB3256C77B382134451E9"
+      },
+      {
+        "path": "artwork\\01-03 - الشتاء - ليل من ورق.jpg",
+        "bytes": 11855,
+        "sha256": "624728D88A18ED2D0610B29EC5E009C8A9EB7C037B1AE11ACAED4C3197A1742E"
+      },
+      {
+        "path": "artwork\\01-04 - الشتاء - دفء الصوف (مرمّمة).jpg",
+        "bytes": 18871,
+        "sha256": "846DCC89D89FE3B1FF0D23459FF84DDC1EF639903DABA69163FCFF5A66FFD347"
+      },
+      {
+        "path": "artwork\\02 - الشتاء - شاي عند النافذة.jpg",
+        "bytes": 15731,
+        "sha256": "5F2D3B6F6458DF38E76C6668AD1E242EE27F7C76834817D3E77F33E13A0B0BE1"
+      },
+      {
+        "path": "artwork\\02-01 - الخريف - غابة الحبر (مرمّمة).jpg",
+        "bytes": 23034,
+        "sha256": "3ABA14C5A5397370534C1C016C14FCB5B5E2C738343783B511141E3C059ACACD"
+      },
+      {
+        "path": "artwork\\02-02 - الخريف - رصيف المطر.jpg",
+        "bytes": 12830,
+        "sha256": "CEA2ABE10C3C56A42137A1C047D98EDBC39695EBAB3A75AD46500BCCFCEA3D88"
+      },
+      {
+        "path": "artwork\\02-03 - الخريف - أوراق الكتان (مرمّمة).jpg",
+        "bytes": 15344,
+        "sha256": "6823222485622062D34D16E1D270B17CD3B8A833A79D1F1F56A6FB1181944ABC"
+      },
+      {
+        "path": "artwork\\02-04 - الخريف - حصاد من فوق (مرمّمة).jpg",
+        "bytes": 10683,
+        "sha256": "30D37ED4FA87466052937C054DE6F5CE4D81D5C2C7EF4B3D79118C72957200BF"
+      },
+      {
+        "path": "artwork\\03 - الشتاء - قفازات على الحبل.jpg",
+        "bytes": 17651,
+        "sha256": "F3F7D6EC242F528A4231B5ED61F6B7F70D1D9B8BA54957315E37BEF6F85958C4"
+      },
+      {
+        "path": "artwork\\03-01 - الربيع - أثر النبات.jpg",
+        "bytes": 12825,
+        "sha256": "AC56DAE73C9119321D379A1A401AFD4ED85CDEF7AC87ED9D0AE00EB920196365"
+      },
+      {
+        "path": "artwork\\03-02 - الربيع - حديقة الخزف.jpg",
+        "bytes": 18705,
+        "sha256": "49BE60FE8F2E5F2F67C95ADD888BD1D1BECF98A7D215B3BDBFB7261103B95D57"
+      },
+      {
+        "path": "artwork\\03-03 - الربيع - عدسة الندى.jpg",
+        "bytes": 9974,
+        "sha256": "671AF88578BDE8C6CA3DB1CC0CFFED223F64344876164D3742A1F7EBD16A4D0C"
+      },
+      {
+        "path": "artwork\\03-04 - الربيع - ريح التفتح.jpg",
+        "bytes": 13712,
+        "sha256": "D683CD56C6D24FFBE1EDD9224640E7188F9C7C3C57F2E0CE560B59E7BF27E1BA"
+      },
+      {
+        "path": "artwork\\04 - الخريف - عاصفة الورق.jpg",
+        "bytes": 20361,
+        "sha256": "BCA54B559A7A70D46B8AC09C96DD1EF3C0C77D41421297BFF62F1380D3FDAA29"
+      },
+      {
+        "path": "artwork\\04-01 - الصيف - ظل المشربية.jpg",
+        "bytes": 13447,
+        "sha256": "6F15D8D6CC12972A927B96CB40C0C638C9E21D3081939ABFD263FA04901EA6D2"
+      },
+      {
+        "path": "artwork\\04-02 - الصيف - ضوء تحت المية.jpg",
+        "bytes": 17443,
+        "sha256": "2C9F5CE107C3CAB64BA5030FED9F5B7F811D99E3E41250E86CFECF9522BE5E11"
+      },
+      {
+        "path": "artwork\\04-03 - الصيف - ملصق الشاطئ.jpg",
+        "bytes": 18353,
+        "sha256": "BD5327A714291C41131A03E75C20151A04C16705933D9616D264915CCAF50992"
+      },
+      {
+        "path": "artwork\\04-04 - الصيف - شرائح البطيخ.jpg",
+        "bytes": 15486,
+        "sha256": "496B33A8D758E79DD40DB1852F032809B9533CF6AE9537187A7F5CD61AF3CF04"
+      },
+      {
+        "path": "artwork\\05 - الخريف - عربة الكستناء.jpg",
+        "bytes": 22975,
+        "sha256": "7C99B5492D0670EC391A1AFCA9BEA79252D487BD15794B892D6EE9BC6973F65A"
+      },
+      {
+        "path": "artwork\\05-01 - رمضان - المسحراتي.jpg",
+        "bytes": 16861,
+        "sha256": "D963591F0C77AA37F68EF85ACE8305D0D16FF1206E3716617D8513AC48443349"
+      },
+      {
+        "path": "artwork\\05-02 - رمضان - أول رشفة.jpg",
+        "bytes": 12883,
+        "sha256": "CB6FAA22256041DA7925A343348C76A2BF6BA966D396D25572502AB6C39571C1"
+      },
+      {
+        "path": "artwork\\05-03 - رمضان - صفوف التراويح.jpg",
+        "bytes": 13480,
+        "sha256": "4B85567D90FD848F0B94BB22C5FE1688E1B461564213352B6FF50ECE673EA60F"
+      },
+      {
+        "path": "artwork\\05-04 - رمضان - زجاج الفانوس.jpg",
+        "bytes": 10811,
+        "sha256": "CBA37C5BB1AC6F8171DFE8E5D7D748973BB4685CF9D3AA03553226F1F83C40FA"
+      },
+      {
+        "path": "artwork\\05-05 - رمضان - ليل التلاوة.jpg",
+        "bytes": 12242,
+        "sha256": "4B69832498A61C58CE4F3C9C2CD6DB3732F91B69DE644463047D9F150E2B78EE"
+      },
+      {
+        "path": "artwork\\06 - الخريف - ثمرة الرمان.jpg",
+        "bytes": 12937,
+        "sha256": "208397B8BB5F00E031D6B94E975AC5E769DA5C029C2B0BA554404731CC7399B0"
+      },
+      {
+        "path": "artwork\\06-01 - عيد الفطر - صاج الكحك.jpg",
+        "bytes": 18743,
+        "sha256": "861F50DBBE0CC9129A201CA4F4AEAFD788C8150E53A9303C56B6BC2A91703FB1"
+      },
+      {
+        "path": "artwork\\06-02 - عيد الفطر - ظرف العيدية.jpg",
+        "bytes": 11719,
+        "sha256": "F1BC229E623402660501FEA5762D19B37270C6D07CCEF27D385E20F6658D1DC7"
+      },
+      {
+        "path": "artwork\\06-03 - عيد الفطر - أول زيارة.jpg",
+        "bytes": 18449,
+        "sha256": "61C79E3089513535C05AC134165B3893DAD06F49AA999BDB648B6F361D653DFF"
+      },
+      {
+        "path": "artwork\\06-04 - عيد الفطر - بالونات العيد.jpg",
+        "bytes": 17830,
+        "sha256": "96A69731588DA0FCB9D541EF7E871A85D808025E564124B3863B5ECEA431881F"
+      },
+      {
+        "path": "artwork\\06-05 - عيد الفطر - فسحة النيل.jpg",
+        "bytes": 12436,
+        "sha256": "56CA76E444C54B913F7876B0225607D46789CC9017D3F3A473EE43F43D20700A"
+      },
+      {
+        "path": "artwork\\07 - الربيع - قطار بين أزهار الخوخ.jpg",
+        "bytes": 30755,
+        "sha256": "027B2E011DB216D50BEECAE3F2DB7B8164A2B16D4F0231575A3D8F0BDBC58473"
+      },
+      {
+        "path": "artwork\\07-01 - عيد الأضحى - صحن المطاف.jpg",
+        "bytes": 16073,
+        "sha256": "6A7C1A436E8F4432D55E54A054682B462C13248BED0B4F1DE23480D472FD808F"
+      },
+      {
+        "path": "artwork\\07-02 - عيد الأضحى - خروف العيد.jpg",
+        "bytes": 16804,
+        "sha256": "4A5BB961DD47E3C972AC457B639686ADC25DEAD51C3CF988F8D3D89EF1AA3BC7"
+      },
+      {
+        "path": "artwork\\07-03 - عيد الأضحى - قسمة الأضحية.jpg",
+        "bytes": 14968,
+        "sha256": "30BB68388FA0FB9CE90A528478199F89B2BBF4D40CFF3913A0CB1AD7AB9A833E"
+      },
+      {
+        "path": "artwork\\07-04 - عيد الأضحى - خيام منى.jpg",
+        "bytes": 13586,
+        "sha256": "5AAA2042F453541260F2E6DAFBA9EF43A58ED338FDF640779EFF21EE6C331941"
+      },
+      {
+        "path": "artwork\\07-05 - عيد الأضحى - الفتة.jpg",
+        "bytes": 12779,
+        "sha256": "AD63C8240C86553B2D3C6D7D2B13A9F3D7633CC624AE01E4FFFFCB68208299DD"
+      },
+      {
+        "path": "artwork\\08 - الربيع - اليعسوب فوق البركة.jpg",
+        "bytes": 26121,
+        "sha256": "F6A3451DB47A60AF56FFF9B079FD141F06CA3E344832F250E308B5CF5852149A"
+      },
+      {
+        "path": "artwork\\09 - الربيع - بيت البذور.jpg",
+        "bytes": 24297,
+        "sha256": "95C52E0EF4AEA5A8D1F88AA719D6693946F8A56B239C631277EAEED92986697D"
+      },
+      {
+        "path": "artwork\\10 - الصيف - سينما السطح.jpg",
+        "bytes": 14469,
+        "sha256": "70E6B8E079E131D71054C5F4F5FCAD61ACE6C00FB455470E10E6F45E85FB778E"
+      },
+      {
+        "path": "artwork\\11 - الصيف - قفزة في المسبح.jpg",
+        "bytes": 20482,
+        "sha256": "7C35D1B6FCBBED410163307E4B2CC8E29FC8DC49E9CCA691C1C806E06B35FF72"
+      },
+      {
+        "path": "artwork\\12 - الصيف - ليمون وثلج.jpg",
+        "bytes": 20468,
+        "sha256": "F2AE7F071B5557BF589E35EDA2A6A3DE01424675492D35785743173153EE8150"
+      },
+      {
+        "path": "artwork\\13 - رمضان - مدفع الإفطار.jpg",
+        "bytes": 15974,
+        "sha256": "E69246EF050F081EC8691093CE7DA8B2B9D2867FC4C5804995746A2F1E74C228"
+      },
+      {
+        "path": "artwork\\14 - رمضان - طريق التراويح.jpg",
+        "bytes": 13088,
+        "sha256": "6EB8D79BFC0C884FEBAAE5B9D195832383AECC7A4173102E1B0467909FA58361"
+      },
+      {
+        "path": "artwork\\15 - رمضان - قطايف بعد الإفطار.jpg",
+        "bytes": 19287,
+        "sha256": "4846BB168AFDA74D417E0EC4365277FB31E9A6562829E6E90F8B64D61EBBFE4F"
+      },
+      {
+        "path": "artwork\\16 - عيد الفطر - أراجيح العيد.jpg",
+        "bytes": 26044,
+        "sha256": "1FA5304E90231E097A09CF7BF0986AC744CF70E738C38C9992A5CF548AFB2A71"
+      },
+      {
+        "path": "artwork\\17 - عيد الفطر - عطر بعد الصلاة.jpg",
+        "bytes": 19402,
+        "sha256": "F80DAEBC7FE096D29CF105C6F6AFC9D7C05AE5252DDF98181E786B0526C2C33A"
+      },
+      {
+        "path": "artwork\\18 - عيد الفطر - صباح العيد فوق السطوح.jpg",
+        "bytes": 22960,
+        "sha256": "07340A375173B0FE95339EFA1296CA623B7F36444315B32E2AD80C3D967DF589"
+      },
+      {
+        "path": "artwork\\19 - عيد الأضحى - صباح في الزريبة.jpg",
+        "bytes": 21722,
+        "sha256": "33FDED6CF710E6C292BA72434B3D066FAED90BCA5C0CF0455EFD294EB883DADE"
+      },
+      {
+        "path": "artwork\\20 - عيد الأضحى - صحن العيد عند الجيران.jpg",
+        "bytes": 20736,
+        "sha256": "10CF1E24F54DE813FAA511F776BE06CB064536BC4D130C0A332873EED9168B47"
+      },
+      {
+        "path": "artwork\\21 - عيد الأضحى - وقفة عرفات.jpg",
+        "bytes": 11423,
+        "sha256": "A7DC2FA96FD29EBFC6BEB20D23DC629450541EC8BF45F5E9177CD74DEF5BAFF4"
+      },
+      {
+        "path": "fonts\\Amiri-Regular.ttf",
+        "bytes": 431116,
+        "sha256": "AB391C4147D054C48976E98322AD0EEFE1427AA0E0502A12A4C75D80A70CFCD7"
+      },
+      {
+        "path": "fonts\\ArefRuqaa-Regular.ttf",
+        "bytes": 110696,
+        "sha256": "CEB786D83BA92F35E96EFCD8623C2858D288E0C543C8761BA35B1020989464F9"
+      },
+      {
+        "path": "fonts\\IBMPlexSansArabic-Regular.ttf",
+        "bytes": 235924,
+        "sha256": "6F611412270A132BBAC838DA9259D4C68569B4175F3B3B8FA3FA36A30B56DAB9"
+      },
+      {
+        "path": "fonts\\Lalezar-Regular.ttf",
+        "bytes": 290016,
+        "sha256": "7B80807BC831F141DE0F7DCF6816412BF0C548968D548C5156CA388733390EA9"
+      },
+      {
+        "path": "fonts\\MarkaziText[wght].ttf",
+        "bytes": 296896,
+        "sha256": "424B7331681160FF2A4B209BFC356EA9564D429A7DAEA43EE4DC28DE8FF4F9FE"
+      },
+      {
+        "path": "fonts\\NotoNaskhArabic[wght].ttf",
+        "bytes": 307592,
+        "sha256": "67B5A525A661B607971FBD3F96A81B89D3A768E74534FCA84F18AC97E6FAB72F"
+      },
+      {
+        "path": "fonts\\ReemKufi[wght].ttf",
+        "bytes": 127152,
+        "sha256": "33EAD1986CD48C138C4D906C9E5A6341877268461F97623409A2014DE1CD4AA4"
+      },
+      {
+        "path": "notices\\amiri-OFL.txt",
+        "bytes": 4389,
+        "sha256": "72DE68E5954F4FDD24702292EF5A32F003CA960EC9330DC86E5EEFB5DFFB9B22"
+      },
+      {
+        "path": "notices\\arefruqaa-OFL.txt",
+        "bytes": 4464,
+        "sha256": "41AC14451A624C69490E24B9AAAAA1F65DC9DC17C3F6F38172FC43D5BA654A1B"
+      },
+      {
+        "path": "notices\\FONT-SOURCES.txt",
+        "bytes": 590,
+        "sha256": "7D10D2F668EF4A8D59ED7891D1DE5168C294C96EE87C537E0AD37B017E84CB73"
+      },
+      {
+        "path": "notices\\ibmplexsansarabic-OFL.txt",
+        "bytes": 4456,
+        "sha256": "7E6B2818EDBD8F6A01AE80641CC8F16A51080D08FB4E532BE3A0B6F74ADB07DA"
+      },
+      {
+        "path": "notices\\lalezar-OFL.txt",
+        "bytes": 4383,
+        "sha256": "327BAC41D89CF9F32E0EFE353228018E1661CFF458A5D4905714958514DF7BD5"
+      },
+      {
+        "path": "notices\\markazitext-OFL.txt",
+        "bytes": 4485,
+        "sha256": "6E7F259EDF178C70B2EE36ACFCC934B76D1CD56BB58D2C8F2AB8B5DDED8BD430"
+      },
+      {
+        "path": "notices\\notonaskharabic-OFL.txt",
+        "bytes": 4382,
+        "sha256": "A7A5A25EB188BF1CD96982030D53E23C33485C69B1044A562254226857EE13AF"
+      },
+      {
+        "path": "notices\\reemkufi-OFL.txt",
+        "bytes": 4434,
+        "sha256": "3E1DEA8822E6E4008FE0EBD2F65F88579683CFEE198C0089407FA197535DBE65"
+      },
+      {
+        "path": "tools\\brotli-1.1.0-notice.txt",
+        "bytes": 1084,
+        "sha256": "3D180008E36922A4E8DAEC11C34C7AF264FED5962D07924AEA928C38E8663C94"
+      },
+      {
+        "path": "tools\\LICENSE",
+        "bytes": 1485,
+        "sha256": "0D74DE3C3CD3196A9ED1BC612CFD5F81D7509D66C4BE34A50F99D61BD1AD00D4"
+      },
+      {
+        "path": "tools\\ots-sanitize.exe",
+        "bytes": 1443328,
+        "sha256": "C48877D2A141E59787D4BB390E55950177E08FCE11C8378EE824F32F993A59C4"
+      },
+      {
+        "path": "tools\\SOURCE.txt",
+        "bytes": 169,
+        "sha256": "5171FD73332E06E25D463E9648E6FC662A08FA721D6C4B00399F923E5BF25ED3"
+      },
+      {
+        "path": "tools\\woff2-1.0.2-notice.txt",
+        "bytes": 1071,
+        "sha256": "D42A3E363D99DA22B860AB760FAA37DFA9781D74C9F3ED634D05109081616513"
+      },
+      {
+        "path": "tools\\zlib-1.3.2-notice.txt",
+        "bytes": 1002,
+        "sha256": "E32FF4E00D9D94930537635291DA39E7E612703334BF6FDE8C7F1686FE8A45A2"
+      }
+    ],
+    "executables": [
+      {
+        "file": "LaTaqnat.exe",
+        "flags": [
+          "IMAGE_DLL_CHARACTERISTICS_DYNAMIC_BASE (0x40)",
+          "IMAGE_DLL_CHARACTERISTICS_NX_COMPAT (0x100)",
+          "IMAGE_DLL_CHARACTERISTICS_TERMINAL_SERVER_AWARE (0x8000)"
+        ],
+        "imports": [
+          "WTSAPI32.dll",
+          "ole32.dll",
+          "COMCTL32.dll",
+          "MSIMG32.DLL",
+          "SHCORE.dll",
+          "GDI32.dll",
+          "USER32.dll",
+          "SHELL32.dll",
+          "ADVAPI32.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-private-l1-1-0.dll",
+          "KERNEL32.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "DWrite.dll",
+          "COMDLG32.DLL",
+          "bcrypt.dll",
+          "dwmapi.dll"
+        ],
+        "signature": "NotSigned"
+      },
+      {
+        "file": "tools/ots-sanitize.exe",
+        "flags": [
+          "IMAGE_DLL_CHARACTERISTICS_DYNAMIC_BASE (0x40)",
+          "IMAGE_DLL_CHARACTERISTICS_NX_COMPAT (0x100)",
+          "IMAGE_DLL_CHARACTERISTICS_TERMINAL_SERVER_AWARE (0x8000)"
+        ],
+        "imports": [
+          "KERNEL32.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-utility-l1-1-0.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-private-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "api-ms-win-crt-multibyte-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-environment-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll"
+        ],
+        "signature": "NotSigned"
+      }
+    ],
+    "defender_exit": 0,
+    "defender_log": "addendum-defender-x86.txt",
+    "completed": "2026-12-14T10:07:51.9449514+02:00"
+  }
+]

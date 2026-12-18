@@ -1,0 +1,28 @@
+[
+  {
+    "architecture": "x64",
+    "groups": {
+      "لا تقنط — الخلفيات الخفيفة من المجموعة الأولى": 31,
+      "لا تقنط — الخلفيات الخفيفة 420×140 بدون كتابة": 21
+    },
+    "byte_identical": 52,
+    "distinct_artwork_ids": 52,
+    "stored_without_zip_compression": 52,
+    "original_art_bytes": 879501,
+    "zip_bytes": 2564304,
+    "zip_sha256": "ab9c88860bb0a68843c51be1775903f4bc82f3f9755f735fec814e0d2b1878bd"
+  },
+  {
+    "architecture": "x86",
+    "groups": {
+      "لا تقنط — الخلفيات الخفيفة من المجموعة الأولى": 31,
+      "لا تقنط — الخلفيات الخفيفة 420×140 بدون كتابة": 21
+    },
+    "byte_identical": 52,
+    "distinct_artwork_ids": 52,
+    "stored_without_zip_compression": 52,
+    "original_art_bytes": 879501,
+    "zip_bytes": 2636564,
+    "zip_sha256": "484888a6855992875d8c932f65672002ac6b58d000e2cffb1f80301535339b06"
+  }
+]

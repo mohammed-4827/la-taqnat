@@ -1,0 +1,22 @@
+[
+  {
+    "architecture": "x86",
+    "run": "A",
+    "sha256": "A516A686EA14CF32B2EFCD40E5F1368C91E5AC4B8CC5012122791A1F48C764BB"
+  },
+  {
+    "architecture": "x86",
+    "run": "B",
+    "sha256": "A516A686EA14CF32B2EFCD40E5F1368C91E5AC4B8CC5012122791A1F48C764BB"
+  },
+  {
+    "architecture": "x64",
+    "run": "A",
+    "sha256": "003CE8CD215EA21276D48DCB1CE8FBBCC0482973D28388C4BE86DA7EE717CC32"
+  },
+  {
+    "architecture": "x64",
+    "run": "B",
+    "sha256": "003CE8CD215EA21276D48DCB1CE8FBBCC0482973D28388C4BE86DA7EE717CC32"
+  }
+]

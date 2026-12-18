@@ -1,0 +1,2 @@
+PASS native clean first run and language
+PASS 30 assertions

@@ -1,0 +1,7 @@
+PASS native clean first run and language
+PASS legacy migration with/without BOM, exact spaces/bars/diacritics, malformed/empty and intentional zero reminders
+PASS all durable fields, committed snapshots, fresh restore after deleting original folder, changed executable registration and native restart
+PASS truncated, unsupported, corrupted, invalid UTF-8, unknown font, oversized, unchanged output; missing v2 language rejected
+PASS interrupted write, registry denial, rollback after filesystem failure, native sharing/read-only failures, immutable prior export, IDs, counters, rollover
+PASS 120 rollback/retry cycles: 40 staged-write errors, 40 replacement errors, 40 registry errors; disk, live config, registration, reload and backup round trip checked
+PASS 1189 assertions

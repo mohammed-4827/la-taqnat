@@ -1,0 +1,1 @@
+PASS: both extracted portable packages launched twice, Settings opened and closed four times per architecture, valid and invalid fonts handled by both shipped helpers.

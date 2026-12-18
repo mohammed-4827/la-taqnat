@@ -1,0 +1,7 @@
+FAIL JPEG EXIF rotation places blue left and red right
+Modal active, answering 2
+Modal active, answering 7
+Modal active, answering 6
+Modal active, answering 7
+Modal active, answering 6
+Modal active, answering 1
